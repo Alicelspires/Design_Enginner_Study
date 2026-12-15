@@ -1,0 +1,128 @@
+.lab_article {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  font-family: var(--font-family-text);
+  color: var(--text-body);
+}
+
+.lab_header {
+  text-align: center;
+  padding-bottom: 28px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.lab_eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  font-weight: var(--font-medium);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--subtitle);
+}
+
+.lab_title {
+  margin: 0;
+  font-family: var(--font-family-title);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: var(--font-regular);
+  line-height: 1.05;
+  color: var(--title);
+}
+
+.lab_title_accent {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.lab_subtitle {
+  margin: 14px auto 0;
+  max-width: 56ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--subtitle);
+}
+
+.lab_subtitle_highlight {
+  font-weight: var(--font-bold);
+  color: var(--title);
+}
+
+.lab_section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lab_description {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+.lab_link_text {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: inherit;
+  text-decoration: none;
+}
+
+.lab_link_text:hover,
+.lab_link_text:focus-visible {
+  text-decoration: underline;
+  color: var(--accent);
+}
+
+.lab_footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-family-text);
+}
+
+.lab_footer_label {
+  margin: 0 0 12px;
+  font-size: 0.72rem;
+  font-weight: var(--font-medium);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--subtitle);
+}
+
+.lab_footer_list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lab_footer_item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+}
+
+.lab_footer_source {
+  font-size: 0.72rem;
+  color: var(--subtitle);
+  opacity: var(--opacity-muted);
+}
+
+.lab_footer_link {
+  color: var(--title);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.lab_footer_link:hover,
+.lab_footer_link:focus-visible {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}

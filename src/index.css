@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+:root {
+    --color-white: #fff;
+    --color-black: #000;
+    --color-gray-100: #f7f7f7;
+    --color-gray-200: #e5e5e5;
+    --color-gray-300: #d4d4d4;
+    --color-gray-500: #737373;
+    --color-gray-700: #404040;
+    --color-gray-800: #262626;
+    --color-gray-900: #171717;
+    --color-yellow-500: #d6b211;
+    --color-yellow-600: #f1d763;
+
+    --font-light: 300;
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-bold: 700;
+    --opacity-muted: 0.72;
+
+    --font-family-title: "Instrument Serif", serif;
+    --font-family-text: "Roboto Flex", sans-serif;
+
+    --radius-sm: 5px;
+    --radius-md: 10px;
+}
+
+:root[data-theme="dark"],
+.dark {
+    --bg: var(--color-gray-900);
+
+    --title: var(--color-white);
+    --subtitle: var(--color-gray-300);
+    --text-body: var(--color-white);
+    --accent: var(--color-yellow-600);
+    --border: var(--color-gray-700);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+        --bg: var(--color-gray-100);
+
+        --title: var(--color-black);
+        --subtitle: var(--color-gray-800);
+        --text-body: var(--color-black);
+        --accent: var(--color-yellow-500);
+        --border: var(--color-gray-300);
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text-body);
+  font-family: var(--font-family-text);
+}
