@@ -20,7 +20,7 @@ This repository serves as a hands-on laboratory to bridge visual design and soft
 | **02** | Component Identity & State Reset | Unique `key` props vs array indexes | [`docs/02-list-identity.md`](docs/02-list-identity.md) |
 | **03** | Performance & Rendering | `React.memo`, `useMemo`, `useCallback`, `lazy` + `Suspense` | [`docs/03-performance.md`](docs/03-performance.md) |
 | **04** | Visual & Debugging | *(In progress)* | — |
-| **05** | Motion & Physics | *(Planned)* Skeleton screens & UI transitions | — |
+| **05** | Motion & Physics | *(Planned)*  | — |
 | **06** | Design Psychology | *(Planned)* | — |
 | **07** | AI Craft & Audit | *(Planned)* | — |
 
