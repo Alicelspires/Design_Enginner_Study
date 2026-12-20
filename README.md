@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img width="80px" alt="Icon for the data structure repository" src="./public/img/engine.png">
+  <img width="80px" alt="Icon for the data structure repository" src="/public/img/engine.png">
 
 # Design_Enginner_Study
 
