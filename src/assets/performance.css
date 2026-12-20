@@ -1,0 +1,331 @@
+.perf_stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.perf_block {
+  padding: 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  box-sizing: border-box;
+}
+
+.perf_block_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  @media (max-width: 600px) {
+    align-items: flex-start;
+  }
+}
+
+.attention_block{
+  background-color: #ffdb65;
+}
+
+.perf_block_title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--title);
+}
+
+.perf_meta {
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.68rem;
+  font-weight: var(--font-medium);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  &.renders {
+    background-color: var(--accent);
+  }
+}
+
+.bg-theme {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+
+  &.bg-light {
+    background-color: #ececec;
+    color: var(--color-black);
+  }
+
+  &.bg-dark {
+    background-color: var(--color-gray-900);
+    color: var(--color-white);
+
+    .perf_widget_text {
+      color: var(--color-white);
+    }
+
+    .perf_action_btn {
+      color: var(--color-white);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+  }
+}
+
+.perf_block_desc {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--subtitle);
+}
+
+.perf_row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.perf_block .perf_metrics_grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  width: 100%;
+  align-items: stretch;
+
+  @media (max-width: 720px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.perf_metrics_grid .perf_metric_card {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm, 4px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.perf_metric_delta {
+  padding: 2px 6px;
+  margin-left: 0;
+}
+
+.perf_input {
+  width: 100%;
+  max-width: 320px;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--title);
+  font-size: 0.82rem;
+  box-sizing: border-box;
+}
+
+.perf_child_card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm, 4px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.perf_child_head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.perf_action_btn {
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm, 4px);
+  background-color: transparent;
+  color: var(--title);
+  font-family: var(--font-family-text);
+  font-size: 0.8rem;
+  font-weight: var(--font-medium);
+  cursor: pointer;
+  transition: border-color 150ms ease, color 150ms ease;
+
+  &:hover,
+  &:focus-visible,
+  &.perf_btn--active {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+}
+
+.perf_widget {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem;
+  border: 1px dashed var(--border);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+
+  &.perf_child_box {
+    width: 100%;
+  }
+}
+
+.perf_tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #c5a100;
+}
+
+.perf_widget_text {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--title);
+}
+
+.perf_code {
+  margin: 0;
+  padding: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--color-gray-800);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  overflow-x: auto;
+  color: var(--color-white);
+}
+
+.perf_tools_list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.perf_tool_item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+
+  .perf_tool_link {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--title);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--accent);
+    }
+  }
+}
+
+.perf_toolbar_row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.perf_skeleton_preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.65rem;
+  border: 1px dashed var(--border);
+  border-radius: 4px;
+}
+
+.perf_skeleton_bar {
+  display: block;
+  height: 10px;
+  width: 100%;
+  border-radius: 3px;
+  background: var(--border);
+  animation: perf_pulse 1.4s ease-in-out infinite;
+
+  &.perf_skeleton_bar--sm {
+    width: 40%;
+  }
+}
+
+.img_chart {
+  max-width: 50%;
+  height: auto;
+}
+
+.perf_stack,
+.perf_block,
+.perf_widget,
+.perf_child_card,
+.perf_child_head,
+.perf_toolbar_row,
+.perf_row,
+.perf_metrics_grid,
+.perf_metric_card {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.perf_code {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+.perf_widget_text,
+.perf_block_desc,
+.perf_tool_link {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.img_chart {
+  display: block;
+  max-width: min(100%, 50%);
+  height: auto;
+}
+
+
+@keyframes perf_pulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}

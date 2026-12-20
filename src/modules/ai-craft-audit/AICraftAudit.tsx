@@ -3,7 +3,7 @@ import NoContentDisplayed from "../../ui/NoContentDisplayed";
 import { content } from "../../data/content";
 
 export default function AICraftAudit() {
-  const pageContent = content.find((item) => item.id === 5) ;
+  const pageContent = content.find((item) => item.id === 6) ;
 
   return (
     <>

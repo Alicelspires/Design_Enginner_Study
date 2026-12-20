@@ -29,11 +29,11 @@
   font-weight: var(--font-regular);
   line-height: 1.05;
   color: var(--title);
-}
 
-.ds_title_accent {
-  font-style: italic;
-  color: var(--accent);
+  .ds_title_accent {
+    font-style: italic;
+    color: var(--accent);
+  }
 }
 
 .ds_lead {
@@ -79,10 +79,10 @@
   font-variant-numeric: tabular-nums;
   cursor: pointer;
   transition: border-color 150ms ease, background-color 150ms ease;
-}
 
-.ds_parent_btn:hover {
-  border-color: var(--accent);
+  &:hover {
+    border-color: var(--accent);
+  }
 }
 
 /* Blocos um abaixo do outro no ritmo de leitura do blog */
@@ -98,10 +98,10 @@
   border: 1px solid var(--border);
   border-top: 2px solid var(--border);
   transition: border-color 150ms ease;
-}
 
-.ds_block--syncing {
-  border-color: var(--accent);
+  &.ds_block--syncing {
+    border-color: var(--accent);
+  }
 }
 
 .ds_block_top {
@@ -136,14 +136,14 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--color-white);
-}
 
-.ds_badge--bad {
-  background-color: #dc2626;
-}
+  &.ds_badge--bad {
+    background-color: #dc2626;
+  }
 
-.ds_badge--good {
-  background-color: #16a34a;
+  &.ds_badge--good {
+    background-color: #16a34a;
+  }
 }
 
 .ds_commits {
@@ -169,30 +169,30 @@
   color: var(--text-body);
   font-family: var(--font-family-text);
   font-size: 0.9rem;
-}
 
-.ds_input:focus {
-  outline: none;
-  border-color: var(--accent);
+  &:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
 }
 
 .ds_list {
   margin: 14px 0 0;
   padding: 0;
   list-style: none;
-}
 
-.ds_list_item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 0;
-  border-bottom: 1px solid var(--border);
-  font-size: 0.9rem;
-}
+  .ds_list_item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
 
-.ds_list_item:last-child {
-  border-bottom: none;
+    &:last-child {
+      border-bottom: none;
+    }
+  }
 }
 
 .ds_item_code {

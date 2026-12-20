@@ -3,7 +3,7 @@ import NoContentDisplayed from "../../ui/NoContentDisplayed";
 import { content } from "../../data/content";
 
 export default function VisualDebugging() {
-  const pageContent = content.find((item) => item.id === 2) ;
+  const pageContent = content.find((item) => item.id === 3) ;
 
   return (
     <>

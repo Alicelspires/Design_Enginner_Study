@@ -2,6 +2,7 @@ import { useState, type ComponentType } from "react";
 
 import Sidebar, { type NavbarLinks } from "./components/Sidebar";
 import DerivedStateDemo from "./modules/state-and-renders/DerivedStateDemo";
+import Performance from "./modules/performance/Performance";
 import VisualDebugging from "./modules/visual-debugging/VisualDebugging"
 import ListKeyDemo from "./modules/list-identity/ListKeyDemo";
 import MotionAnimation from "./modules/motion-and-physics/MotionAnimation";
@@ -9,11 +10,12 @@ import DesignPsychology from "./modules/design-psychology/DesignPsychology";
 import AICraftAudit from "./modules/ai-craft-audit/AICraftAudit";
 
 import "./index.css";
-import "./assets/styles/sidebar.css";
-import "./assets/styles/derivedState.css"
-import "./assets/styles/modulesMainLayout.css";
-import "./assets/styles/listKeyDemo.css"
-import "./assets/styles/noContentDisplayed.css"
+import "./assets/sidebar.css";
+import "./assets/derivedState.css"
+import "./assets/modulesMainLayout.css";
+import "./assets/listKeyDemo.css"
+import "./assets/noContentDisplayed.css"
+import "./assets/performance.css"
 
 type SectionConfig = NavbarLinks & {
   component?: ComponentType;
@@ -22,10 +24,11 @@ type SectionConfig = NavbarLinks & {
 const navbarAside: SectionConfig[] = [
   { id: 0, label: "State & Performance", component: () => <DerivedStateDemo /> },
   { id: 1, label: "Component Identity & State Reset", component: () => <ListKeyDemo /> },
-  { id: 2, label: "Visual & Debugging", component: () => <VisualDebugging /> },
-  { id: 3, label: "Motion & Physics", component: () => <MotionAnimation /> },
-  { id: 4, label: "Design Psychology", component: () => <DesignPsychology /> },
-  { id: 5, label: "AI Craft & Audit", component: () => <AICraftAudit /> },
+  { id: 2, label: "Performance & Rendering", component: () => <Performance /> },
+  { id: 3, label: "Visual & Debugging", component: () => <VisualDebugging /> },
+  { id: 4, label: "Motion & Physics", component: () => <MotionAnimation /> },
+  { id: 5, label: "Design Psychology", component: () => <DesignPsychology /> },
+  { id: 6, label: "AI Craft & Audit", component: () => <AICraftAudit /> },
 ];
 
 function App() {
@@ -42,7 +45,17 @@ function App() {
         onSelect={setActiveId}
       />
 
-      <main style={{ flex: 1, padding: "40px 32px", maxWidth: "860px", margin: "0 auto" }}>
+       <main
+        style={{
+          flex: 1,
+          minWidth: 0,
+          padding: "40px 10px",
+          maxWidth: "860px",
+          width: "100%",
+          margin: "0 auto",
+          boxSizing: "border-box",
+        }}
+      >
         {ActiveComponent && <ActiveComponent />}
       </main>
     </div>

@@ -18,7 +18,11 @@ export type ContentProps = {
 export const content: ContentProps[] = [
   {
     id: 0,
-    title: (<> The <span className="ds_title_accent">Derived</span> State </> ),
+    title: (
+      <>
+        The <span className="lab_title_accent">Derived</span> State
+      </>
+    ),
     eyebrow: "Render Cycle & State Flow",
     subtitle: "Using unecessary useEffect makes the component render on duplicity, generating flash/loading visual effect for each letter typed. ",
     description: ( <>
@@ -37,9 +41,13 @@ export const content: ContentProps[] = [
       },
     ], 
   },
-    {
+  {
     id: 1,
-    title: (<> The <span className="ds_title_accent">Key</span> Resolution </> ),
+    title: (
+      <>
+        The <span className="lab_title_accent">Key</span> Resolution
+      </>
+    ),
     eyebrow: "Component Identity & State Reset",
     subtitle: "Using array indexes as keys binds local component state to list positions rather than the items themselves.",
     description: ( <>
@@ -58,9 +66,60 @@ export const content: ContentProps[] = [
       },
       {
         label: "Preserving and Resetting State",
-        href: "https://react.dev/learn/preserving-and-resetting-state",
+        href: "https://react.dev/learn/preserving-and-resetting-state#option-2-resetting-state-with-a-key",
         source: "Website React documentation",
       },
     ], 
+  },
+  {
+    id: 2,
+    title: (
+      <>
+        Render <span className="lab_title_accent">Performance</span>
+      </>
+    ),
+    eyebrow: "Architecture & Runtime",
+    subtitle: "Rendering strategies, React memoization, code splitting, and performance telemetry.",
+    description: (
+      <>
+        To measure and optimize the rendering performance of our website, we can use built-in
+        features, extensions, and online tools to prevent, or at least, reduce the time users spend
+        waiting while content loads or requests complete. Tools like <strong><code>React.memo</code></strong>,{" "}
+        <strong><code>useMemo</code></strong>, and <strong><code>useCallback</code></strong> help when you have real re-render
+        pressure or unstable dependencies
+        <br />
+        <br />
+        For heavier views, <strong><code>lazy</code></strong> with <strong><code>Suspense</code></strong> defers non-critical bundles
+        until the user asks for them, and its always a good ideia to visual performance/load feedback for the user, 
+        keeping initial load lean using skeleton previews or other ways to show that the content is being loaded.
+      </>
+    ),
+    citations: [
+      {
+        label: "14 Front End System Design Concepts | Explained in 10 Minutes",
+        href: "https://youtu.be/YO7R0rYWDl8?si=rPpEyU_gr_8sQB6I",
+        source: "Youtube"
+      },
+      {
+        label: "Memo function",
+        href: "https://react.dev/reference/react/memo",
+        source: "Website React documentation"
+      },
+      {
+        label: "useMemo",
+        href: "https://react.dev/reference/react/useMemo",
+        source: "Website React documentation"
+      },
+      {
+        label: "useCallback",
+        href: "https://react.dev/reference/react/useCallback",
+        source: "Website React documentation"
+      },
+      {
+        label: "Lazy load",
+        href: "https://react.dev/reference/react/lazy",
+        source: "Website React documentation"
+      },
+    ],
   },
 ];
